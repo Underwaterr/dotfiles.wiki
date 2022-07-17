@@ -27,3 +27,6 @@ Finally, pull down the changes:
 ```
 dotfiles checkout
 ```
+
+# TODO
+Make this a script on the internet I can run via `curl -Lks  <URL> | /bin/bash`
