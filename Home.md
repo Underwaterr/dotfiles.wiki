@@ -18,7 +18,12 @@ Next, clone the repo down:
 git clone --bare https://github.com/Underwaterr/dotfiles.git $HOME/.dotfiles
 ```
 
-And pull down the changes:
+Archive the old `.bashrc`:
+```
+mv .bashrc .bashrc_old
+```
+
+Finally, pull down the changes:
 ```
 dotfiles checkout
 ```
